@@ -1,7 +1,7 @@
 ### game-mruby
 
 `game-mruby` is a build and packaging repo for a customized mruby distribution used by
-[`Game`]().
+[`Game`](https://github.com/ralph-builds-exe/Game).
 
 ### What it does?
 
